@@ -1,0 +1,11 @@
+{
+  "name": "fairway-club",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Premium golf scoring web app template: WHS handicaps, events, live leaderboards, Firestore sync.",
+  "scripts": {
+    "start": "python3 -m http.server 5173",
+    "test": "node --test"
+  }
+}
